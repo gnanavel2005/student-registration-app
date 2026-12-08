@@ -1,4 +1,5 @@
 # Student Registration & Management App
+**Live demo:** https://student-registration-app-smoky.vercel.app
 
 A React app to register students and manage their details. Built with React 18 and Vite.
 
